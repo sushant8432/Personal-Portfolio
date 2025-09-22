@@ -1,0 +1,44 @@
+html {
+  scroll-behavior: smooth;
+}
+
+/* Glassmorphism style */
+.glassmorphism {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.dark .glassmorphism {
+  background: rgba(0, 0, 0, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Gradient text colors */
+.gradient-text {
+  background: linear-gradient(135deg, #f6d365 0%, #fda085 100%); /* gold → peach */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.dark .gradient-text {
+  background: linear-gradient(135deg, #43cea2 0%, #185a9d 100%); /* aqua green → deep teal */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Background gradients */
+body {
+  background: linear-gradient(135deg, #fffaf5 0%, #fef9e7 50%, #fceabb 100%); 
+  /* soft ivory → champagne gold */
+  color: #1a1a1a;
+}
+
+.dark body {
+  background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%); 
+  /* deep teal → ocean blue */
+  color: #f5f5f5;
+}
