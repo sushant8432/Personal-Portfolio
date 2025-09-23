@@ -24,7 +24,7 @@ const Projects: React.FC = () => {
       description: 'A modern food ordering system using QR codes for seamless restaurant experiences.',
       longDescription: 'QRify is a comprehensive food ordering system that revolutionizes the dining experience by eliminating traditional menus and waitstaff interactions. Customers simply scan a QR code to access the digital menu, place orders, and make payments seamlessly.',
       technologies: ['HTML5', 'CSS3', 'JavaScript', 'Node.js', 'Express.js', 'MongoDB'],
-      liveLink: '#',
+      liveLink: 'https://loginqrify.netlify.app/',
       image: 'https://images.pexels.com/photos/4393668/pexels-photo-4393668.jpeg?auto=compress&cs=tinysrgb&w=800',
       features: [
         'QR Code-based menu access',
@@ -40,7 +40,7 @@ const Projects: React.FC = () => {
       description: 'A feature-rich chat application with real-time messaging and modern UI design.',
       longDescription: 'A full-featured real-time chat application built with the MERN stack and Socket.IO. Features include private messaging, group chats, file sharing, emoji support, and real-time notifications.',
       technologies: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Socket.IO'],
-      liveLink: '#',
+      liveLink: 'https://chat-app-git-main-sushant-s-projects-8b15c565.vercel.app/login',
       githubLink: '#',
       image: 'https://images.pexels.com/photos/577585/pexels-photo-577585.jpeg?auto=compress&cs=tinysrgb&w=800',
       features: [
